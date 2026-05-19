@@ -1,0 +1,61 @@
+- generic [ref=e800]:
+  - generic [ref=e801]:
+    - generic [ref=e802]:
+      - generic [ref=e803]:
+        - generic [ref=e804]:
+          - button "Open Menu" [ref=e805] [cursor=pointer]
+          - img "Open Menu" [ref=e806]
+        - generic [ref=e808]: Swag Labs
+        - generic [ref=e811]: "3"
+      - generic [ref=e813]: Your Cart
+    - generic [ref=e815]:
+      - generic [ref=e816]:
+        - generic [ref=e817]: QTY
+        - generic [ref=e818]: Description
+        - generic [ref=e819]:
+          - generic [ref=e820]: "1"
+          - generic [ref=e821]:
+            - link "Sauce Labs Bike Light" [ref=e822] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e823]: Sauce Labs Bike Light
+            - generic [ref=e824]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e825]:
+              - generic [ref=e826]: $9.99
+              - button "Remove" [ref=e827] [cursor=pointer]
+        - generic [ref=e828]:
+          - generic [ref=e829]: "1"
+          - generic [ref=e830]:
+            - link "Sauce Labs Bolt T-Shirt" [ref=e831] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e832]: Sauce Labs Bolt T-Shirt
+            - generic [ref=e833]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+            - generic [ref=e834]:
+              - generic [ref=e835]: $15.99
+              - button "Remove" [ref=e836] [cursor=pointer]
+        - generic [ref=e837]:
+          - generic [ref=e838]: "1"
+          - generic [ref=e839]:
+            - link "Sauce Labs Backpack" [ref=e840] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e841]: Sauce Labs Backpack
+            - generic [ref=e842]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e843]:
+              - generic [ref=e844]: $29.99
+              - button "Remove" [ref=e845] [cursor=pointer]
+      - generic [ref=e846]:
+        - button "Go back Continue Shopping" [ref=e847] [cursor=pointer]:
+          - img "Go back" [ref=e848]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e849] [cursor=pointer]
+  - contentinfo [ref=e850]:
+    - list [ref=e851]:
+      - listitem [ref=e852]:
+        - link "Twitter" [ref=e853] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e854]:
+        - link "Facebook" [ref=e855] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e856]:
+        - link "LinkedIn" [ref=e857] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e858]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy

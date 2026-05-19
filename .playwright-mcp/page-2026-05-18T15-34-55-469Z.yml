@@ -1,0 +1,51 @@
+- generic [ref=e411]:
+  - generic [ref=e412]:
+    - generic [ref=e413]:
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - button "Open Menu" [ref=e416] [cursor=pointer]
+          - img "Open Menu" [ref=e417]
+        - generic [ref=e419]: Swag Labs
+        - generic [ref=e422]: "2"
+      - generic [ref=e424]: Your Cart
+    - generic [ref=e426]:
+      - generic [ref=e427]:
+        - generic [ref=e428]: QTY
+        - generic [ref=e429]: Description
+        - generic [ref=e439]:
+          - generic [ref=e440]: "1"
+          - generic [ref=e441]:
+            - link "Sauce Labs Bike Light" [ref=e442] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e443]: Sauce Labs Bike Light
+            - generic [ref=e444]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e445]:
+              - generic [ref=e446]: $9.99
+              - button "Remove" [ref=e447] [cursor=pointer]
+        - generic [ref=e448]:
+          - generic [ref=e449]: "1"
+          - generic [ref=e450]:
+            - link "Sauce Labs Bolt T-Shirt" [ref=e451] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e452]: Sauce Labs Bolt T-Shirt
+            - generic [ref=e453]: Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt.
+            - generic [ref=e454]:
+              - generic [ref=e455]: $15.99
+              - button "Remove" [ref=e456] [cursor=pointer]
+      - generic [ref=e457]:
+        - button "Go back Continue Shopping" [ref=e458] [cursor=pointer]:
+          - img "Go back" [ref=e459]
+          - text: Continue Shopping
+        - button "Checkout" [ref=e460] [cursor=pointer]
+  - contentinfo [ref=e461]:
+    - list [ref=e462]:
+      - listitem [ref=e463]:
+        - link "Twitter" [ref=e464] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e465]:
+        - link "Facebook" [ref=e466] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e467]:
+        - link "LinkedIn" [ref=e468] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e469]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
